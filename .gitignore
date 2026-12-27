@@ -1,0 +1,24 @@
+# Biometric database
+face_database/
+students/
+*.pkl
+*.pickle
+
+# Attendance records
+attendance_*.xlsx
+*.csv
+
+# Personal data
+*.jpg
+*.jpeg
+*.png
+
+# Temporary files
+~$*
+.~lock.*
+__pycache__/
+*.pyc
+
+# Local environments
+venv/
+.env
